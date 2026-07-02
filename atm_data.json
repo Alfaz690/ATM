@@ -1,0 +1,18 @@
+{
+    "user1": {
+        "pin": "1234",
+        "balance": 120000.0,
+        "history": [
+            "2026-07-02 09:46:24 | Withdrawal: -\u20b95,000.00"
+        ],
+        "failed_attempts": 0,
+        "locked_until": null
+    },
+    "user2": {
+        "pin": "5678",
+        "balance": 87500.0,
+        "history": [],
+        "failed_attempts": 0,
+        "locked_until": null
+    }
+}
